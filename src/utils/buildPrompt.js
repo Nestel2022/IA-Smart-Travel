@@ -67,6 +67,8 @@ Devuelve SOLO JSON válido con este formato:
 Reglas:
 - Máximo 8 lugares.
 - Ordena por cercanía.
+- "category" debe ser un único valor de categoría (no lista, sin comas).
+- Si hay preferencias, "category" debe ser exactamente una de esas preferencias.
 - No inventes datos específicos si no los conoces: usa "desconocido", null o "".
 - No incluyas texto fuera del JSON.`;
 }
